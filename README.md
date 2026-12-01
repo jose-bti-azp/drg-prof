@@ -3,8 +3,8 @@
 Página de entrada de Dr. Grandel España para centros de estética: portada, novedades (Timeless, Ampoule Selection y Pro Collagen, cada una enlazada a su landing B2B), testimonios en vídeo, tour activo, marca alemana, Dr. Grandel en España y contacto.
 
 ## Dónde se ve
-- Provisional (solo para el equipo): https://jose-bti-azp.github.io/drg-prof/ (GitHub Pages desde `main`, sin dominio propio, con `noindex`).
-- Definitivo: www.dr-grandel.es. Al pasar al dominio: añadir CNAME, cambiar canonical y og (`og:url`, `og:image`) a www.dr-grandel.es y quitar `<meta name="robots" content="noindex">`.
+- https://www.dr-grandel.es (GitHub Pages desde `main`, dominio en el archivo CNAME). dr-grandel.es, sin www, redirige a www.
+- Visible en buscadores desde el paso al dominio (se quitó el `noindex` de la portada; el aviso legal mantiene `noindex, follow`).
 
 ## Ramas
 - `main`: lo que se publica. Solo la actualiza Claude cuando Jose lo pide, con doble confirmación.
