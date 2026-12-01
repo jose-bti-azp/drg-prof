@@ -180,9 +180,9 @@ header.scrolled{background:rgba(246,241,232,.94);backdrop-filter:blur(10px);box-
 .tour .lead{color:#ece5d8}
 .tour .chips{display:flex;flex-wrap:wrap;gap:10px;margin:26px 0 34px}
 .tour .chips span{font-size:16px;padding:8px 15px;border:1px solid rgba(236,220,191,.55);border-radius:999px;color:var(--gold-2)}
-.dates{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);border-radius:4px;overflow:hidden;margin-bottom:34px}
+.dates{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);border-radius:4px;overflow:hidden;margin-bottom:34px}
 .dates li{background:var(--green);padding:16px 14px}
-.dates::after{content:"";background:var(--green)}
+.dates-h{font-size:15px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--gold-2);margin-bottom:12px}
 .dates b{display:block;font-family:var(--serif);font-weight:500;font-size:30px;line-height:1;color:var(--gold-soft);font-variant-numeric:lining-nums}
 .dates b small{font-family:var(--sans);font-size:14px;letter-spacing:.12em;text-transform:uppercase;margin-left:4px;color:var(--gold-2)}
 .dates span{display:block;margin-top:6px;font-size:16.5px}
@@ -191,7 +191,7 @@ header.scrolled{background:rgba(246,241,232,.94);backdrop-filter:blur(10px);box-
 .tour .btn-gold{background:var(--gold-soft);color:var(--green-ink)}
 .tour .btn-gold:hover{background:#fff}
 @media (max-width:900px){.tour-grid{grid-template-columns:1fr}}
-@media (max-width:560px){.dates{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.dates{grid-template-columns:repeat(2,1fr)}.dates::after{content:"";background:var(--green)}}
 
 /* marca */
 .brand-sec{background:var(--cream);position:relative;overflow:hidden}
@@ -422,15 +422,18 @@ footer .f2{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,25
       <span class="eyebrow">Tour Timeless PRO · Noviembre – diciembre</span>
       <h2>Ven a probar Timeless <em>en un taller gratuito</em></h2>
       <p class="lead">Formación avanzada para esteticistas: el protocolo de cabina Timeless, la ciencia que hay detrás y la práctica, en una mañana o una tarde. Para centros que ya trabajan Dr. Grandel y para los que aún no lo han probado.</p>
-      <div class="chips"><span>Plazas gratuitas</span><span>7 ciudades</span><span>Edición de mañana y de tarde</span></div>
+      <div class="chips"><span>Gratuito</span><span>9 talleres</span><span>Edición de mañana y de tarde</span></div>
+      <p class="dates-h">9 talleres en 8 ciudades</p>
       <ul class="dates">
         <li data-date="2026-11-25"><b>25<small>nov</small></b><span>Badalona</span></li>
         <li data-date="2026-11-26"><b>26<small>nov</small></b><span>Barcelona</span></li>
         <li data-date="2026-11-28"><b>28<small>nov</small></b><span>Tarragona</span></li>
         <li data-date="2026-11-30"><b>30<small>nov</small></b><span>Girona</span></li>
+        <li data-date="2026-12-07"><b>7<small>dic</small></b><span>Barcelona</span></li>
         <li data-date="2026-12-09"><b>9<small>dic</small></b><span>Lleida</span></li>
         <li data-date="2026-12-10"><b>10<small>dic</small></b><span>Vic</span></li>
         <li data-date="2026-12-14"><b>14<small>dic</small></b><span>Valencia</span></li>
+        <li data-date="2026-12-15"><b>15<small>dic</small></b><span>Elche</span></li>
       </ul>
       <a class="btn btn-gold" href="https://tour-timeless.dr-grandel.es/?lang=es" data-ev="tour-timeless">Reserva tu plaza <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
