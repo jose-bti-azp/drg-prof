@@ -281,6 +281,28 @@ footer .f2{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,25
 /* mobile WhatsApp float */
 .wa-float{position:fixed;right:18px;bottom:18px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:none;place-items:center;box-shadow:0 10px 24px -8px rgba(0,0,0,.4)}
 .wa-float svg{width:28px;height:28px}
+.igfab{position:fixed;right:18px;bottom:18px;z-index:61;width:56px;height:56px;border-radius:50%;border:0;cursor:pointer;background:var(--green);color:#fff;display:grid;place-items:center;box-shadow:0 0 0 2px rgba(255,255,255,.75),0 10px 24px -8px rgba(0,0,0,.4);transition:transform .15s}
+.igfab:hover{transform:scale(1.05)}
+.igfab svg{width:26px;height:26px}
+.igfab:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media (max-width:760px){.igfab{bottom:86px}}
+@media (min-width:761px){.igfab{right:24px;bottom:24px;width:60px;height:60px}}
+.igcard{position:fixed;right:16px;bottom:154px;z-index:62;width:min(320px,calc(100vw - 32px));background:#fff;color:var(--ink);border-radius:8px;box-shadow:0 24px 48px -16px rgba(0,0,0,.4);padding:22px 20px 18px;text-align:left}
+@media (min-width:761px){.igcard{right:24px;bottom:96px}}
+.igcard[hidden]{display:none}
+.igcard .igc-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.igcard .igc-head img{width:46px;height:46px;border-radius:50%;background:var(--cream);padding:9px;border:1px solid var(--line)}
+.igcard .igc-head b{display:block;font-size:17px;line-height:1.2}
+.igcard .igc-head span{font-size:15px;color:var(--muted)}
+.igcard p{font-size:16px;color:var(--muted);margin:0 0 16px;line-height:1.5}
+.igcard .igb{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;font-family:var(--sans);font-weight:500;font-size:16px;letter-spacing:.04em;text-decoration:none;padding:13px 18px;border-radius:999px;border:1.5px solid var(--green);transition:.2s}
+.igcard .igb+.igb{margin-top:8px}
+.igcard .igb-main{background:var(--green);color:#fff}
+.igcard .igb-main:hover{background:var(--green-2)}
+.igcard .igb-ghost{color:var(--green);background:transparent}
+.igcard .igb svg{width:20px;height:20px}
+.igcard .igc-x{position:absolute;top:6px;right:6px;width:40px;height:40px;border:0;background:transparent;font-size:24px;line-height:1;color:var(--muted);cursor:pointer;border-radius:50%}
+.igcard .igc-x:hover{background:var(--cream)}
 @media (max-width:760px){.wa-float{display:grid}}
 </style>
 </head>
@@ -524,9 +546,24 @@ footer .f2{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,25
 </footer>
 
 <a class="wa-float" href="https://wa.me/34678496117?text=Hola%20Jose%20Antonio%2C%20tengo%20un%20centro%20de%20est%C3%A9tica%20y%20me%20interesa%20trabajar%20Dr.%20Grandel." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" data-ev="whatsapp-flotante"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg></a>
+<button type="button" class="igfab" id="igFab" aria-label="Instagram de Dr. Grandel" aria-expanded="false" aria-controls="igCard"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg></button>
+<div class="igcard" id="igCard" role="dialog" aria-labelledby="igcTitle" hidden>
+  <button type="button" class="igc-x" id="igClose" aria-label="Cerrar">×</button>
+  <div class="igc-head"><img src="img/monogram.svg" alt=""><div><b id="igcTitle">Dr. Grandel Spain</b><span>@dr.grandel_spain</span></div></div>
+  <p>¿Tienes dudas? Escríbenos por Instagram: entra en nuestro perfil y pulsa el botón de mensaje.</p>
+  <a class="igb igb-main" href="https://www.instagram.com/dr.grandel_spain/" target="_blank" rel="noopener" data-ev="instagram-missatge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r=".6" fill="currentColor"/></svg><span>Escríbenos en Instagram</span></a>
+</div>
+
+
 
 <script>
 (function(){
+  var igFab=document.getElementById('igFab'), igCard=document.getElementById('igCard');
+  function igOpen(o){ igCard.hidden=!o; igFab.setAttribute('aria-expanded',String(o)); if(o){ var m=igCard.querySelector('.igb-main'); if(m) m.focus(); } }
+  igFab.addEventListener('click',function(e){ e.stopPropagation(); igOpen(igCard.hidden); });
+  document.getElementById('igClose').addEventListener('click',function(){ igOpen(false); igFab.focus(); });
+  document.addEventListener('click',function(e){ if(!igCard.hidden && !igCard.contains(e.target) && !igFab.contains(e.target)) igOpen(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && !igCard.hidden){ igOpen(false); igFab.focus(); } });
   // Vídeo: se carga YouTube (sin cookies) solo cuando se pulsa
   document.querySelectorAll('.vid[data-yt]').forEach(function(a){
     a.addEventListener('click',function(e){
