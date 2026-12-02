@@ -117,7 +117,13 @@ window.DRG_I18N = {
   "@aria:home.footer.116": "Escriu per WhatsApp",
   "@aria:home.footer.118": "Tanca",
   "home.footer.121": "Tens dubtes? Escriu-nos per Instagram: entra al nostre perfil i prem el botó de missatge.",
-  "home.footer.122": "Escriu-nos a Instagram"
+  "home.footer.122": "Escriu-nos a Instagram",
+  "@alt:home.marca.123": "Fotografia històrica dels inicis del laboratori Grandel",
+  "@alt:home.marca.124": "Emulsió en preparació al laboratori d'Augsburg",
+  "@alt:home.marca.125": "Segellat a la flama d'ampolles de vidre a la línia de producció",
+  "@alt:home.marca.126": "Ampolles acabades d'omplir a la línia de producció",
+  "@alt:home.marca.127": "Passadís de la seu de Dr. Grandel a Augsburg",
+  "@alt:home.marca.128": "Vestíbul de la seu de Grandel a Augsburg"
  },
  "eu": {
   "@aria:home.top.1": "Dr. Grandel Espainia",
@@ -219,7 +225,13 @@ window.DRG_I18N = {
   "@aria:home.footer.117": "Dr. Grandel Instagramen",
   "@aria:home.footer.118": "Itxi",
   "home.footer.121": "Zalantzarik? Idatzi iezaguzu Instagram bidez: sartu gure profilean eta sakatu mezu-botoia.",
-  "home.footer.122": "Idatzi iezaguzu Instagramen"
+  "home.footer.122": "Idatzi iezaguzu Instagramen",
+  "@alt:home.marca.123": "Grandel laborategiaren hasierako argazki historikoa",
+  "@alt:home.marca.124": "Emultsioa prestatzen Augsburgoko laborategian",
+  "@alt:home.marca.125": "Beirazko anpulak garraz zigilatzen ekoizpen-lerroan",
+  "@alt:home.marca.126": "Berriki betetako anpulak ekoizpen-lerroan",
+  "@alt:home.marca.127": "Dr. Grandelen Augsburgoko egoitzako korridorea",
+  "@alt:home.marca.128": "Grandelen Augsburgoko egoitzako atondoa"
  }
 };
 

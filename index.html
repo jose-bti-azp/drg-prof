@@ -211,6 +211,15 @@ header.scrolled{background:rgba(246,241,232,.94);backdrop-filter:blur(10px);box-
 @media (max-width:900px){.brand-grid{grid-template-columns:1fr;gap:50px}}
 
 /* españa */
+/* Mosaico de fotos de Augsburgo (separa marca alemana de España) */
+.mosaic{position:relative;max-width:calc(var(--wrap) + 160px);margin:80px auto 0;padding:0 28px;display:grid;grid-template-columns:repeat(5,1fr) 1.65fr;gap:10px}
+.mosaic figure{margin:0;overflow:hidden;border-radius:4px;aspect-ratio:1/1;background:var(--sand)}
+.mosaic figure.wide{aspect-ratio:auto;position:relative}
+.mosaic figure.wide img{position:absolute;inset:0}
+.mosaic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s}
+.mosaic figure:hover img{transform:scale(1.04)}
+@media (max-width:900px){.mosaic{grid-template-columns:repeat(3,1fr);margin-top:60px}.mosaic figure.wide{grid-column:span 2;order:-1}.mosaic .m-hide{display:none}}
+@media (max-width:560px){.mosaic{grid-template-columns:1fr 1fr;gap:8px;padding:0 20px}.mosaic figure.wide{grid-column:1/-1;aspect-ratio:3/2}}
 .spain{background:var(--green);color:#f3eee5;position:relative;overflow:hidden}
 .spain .eyebrow{color:var(--gold-2)}
 .spain h2 em{color:var(--gold-2)}
@@ -487,6 +496,14 @@ footer .f2{margin-top:26px;padding-top:22px;border-top:1px solid rgba(255,255,25
       <div class="stat" data-i18n="home.marca.74"><b>50<small>+</small></b><span>países con presencia profesional</span></div>
       <div class="stat" data-i18n="home.marca.75"><b>3.ª</b><span>generación de la familia Grandel</span></div>
     </div>
+  </div>
+  <div class="mosaic rv">
+    <figure><img src="img/mos-fundador.jpg" alt="Fotografía histórica de los inicios del laboratorio Grandel" width="720" height="720" loading="lazy" data-i18n-alt="home.marca.123"></figure>
+    <figure><img src="img/mos-laboratorio.jpg" alt="Emulsión en preparación en el laboratorio de Augsburgo" width="720" height="720" loading="lazy" data-i18n-alt="home.marca.124"></figure>
+    <figure><img src="img/mos-sellado.jpg" alt="Sellado a llama de ampollas de vidrio en la línea de producción" width="720" height="720" loading="lazy" data-i18n-alt="home.marca.125"></figure>
+    <figure><img src="img/mos-ampollas.jpg" alt="Ampollas recién llenadas en la línea de producción" width="720" height="720" loading="lazy" data-i18n-alt="home.marca.126"></figure>
+    <figure class="m-hide"><img src="img/mos-pasillo.jpg" alt="Pasillo de la sede de Dr. Grandel en Augsburgo" width="720" height="720" loading="lazy" data-i18n-alt="home.marca.127"></figure>
+    <figure class="wide"><img src="img/mos-sede.jpg" alt="Vestíbulo de la sede de Grandel en Augsburgo" width="1200" height="800" loading="lazy" data-i18n-alt="home.marca.128"></figure>
   </div>
 </section>
 
