@@ -11,3 +11,18 @@ Cuando el equipo cambia el castellano en beta:
 
 Otras: `tools/mark.py` (marca textos con data-i18n; incremental), `tools/runtime.js` (código del selector, se copia dentro de js/i18n.js), `tr/` (memoria de traducción de la versión inicial, `tm_es.json` + `b*.py`, y `extras.py` con título, descripción y mensajes).
 Criterios: tuteo en CA; «zu» en EU; nombres de producto sin traducir; mismas etiquetas HTML que el castellano.
+
+## Fuentes compartidas del Previsualizador (panel_fuentes.py)
+
+El panel «Previsualizador Webs» admite como máximo 512 archivos. Las tipografías
+(Cormorant Garamond y Jost) se guardan una sola vez en la carpeta raíz `fuentes/`
+del panel; esta carpeta `herramientas-i18n/fuentes/` tiene la misma copia.
+
+Antes de subir una web al panel (copia en /home/claude/out/sites/<código>/):
+
+    python3 herramientas-i18n/tools/panel_fuentes.py /home/claude/out/sites
+
+Quita de la copia las fuentes idénticas a las compartidas y cambia sus rutas en
+los .html/.css/.js para que apunten a `fuentes/` de la raíz del panel. Las webs
+publicadas (GitHub Pages) no cambian: solo afecta a la copia del panel.
+Nunca borres la carpeta raíz `fuentes/` del panel.
