@@ -253,6 +253,7 @@ window.DRG_I18N = {
     $$("[data-i18n-"+a[0]+"]").forEach(function(el){ ORIG_ATTR[a[0]+":"+el.getAttribute("data-i18n-"+a[0])] = el.getAttribute(a[1]); });
   });
   var META = document.querySelector('meta[name="description"]');
+  var CANON = document.querySelector('link[rel="canonical"]'), CANON_BASE = CANON ? CANON.getAttribute("href").split("?")[0] : "";
   var ORIG_TITLE = document.title, ORIG_DESC = META ? META.getAttribute("content") : "";
   var LINKS = $$("a[href]").map(function(a){ return {el:a, href:a.getAttribute("href")}; });
 
@@ -284,6 +285,7 @@ window.DRG_I18N = {
   function apply(l){
     if (LANGS.indexOf(l) < 0) l = "es";
     html.lang = l;
+    if (CANON) CANON.setAttribute("href", CANON_BASE + (l === "es" ? "" : "?lang=" + l));
     $$("[data-i18n]").forEach(function(el){
       var k = el.getAttribute("data-i18n"), v = tr(l, k);
       el.innerHTML = v != null ? v : ORIG[k];

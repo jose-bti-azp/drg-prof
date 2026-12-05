@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /herramientas-i18n/
+
+Sitemap: https://www.dr-grandel.es/sitemap.xml
