@@ -64,16 +64,15 @@ window.DRG_I18N = {
   "home.testimonios.45": "Surto amb les piles supercarregades i estic encantada amb el producte: els resultats són superbons.",
   "home.testimonios.47": "M'ha deixat una pell superbonica, amb aquella sensació espectacular que tot estirava cap amunt.",
   "@alt:home.tour.49": "Grup d'esteticistes amb el seu diploma després d'una Masterclass Dr. Grandel",
-  "home.tour.51": "Tour Timeless PRO · Novembre – desembre",
+  "home.tour.51": "Tour Timeless PRO · Novembre – gener",
   "home.tour.52": "Vine a provar Timeless <em>en un taller gratuït</em>",
   "home.tour.53": "Formació avançada per a esteticistes: el protocol de cabina Timeless, la ciència que hi ha al darrere i la pràctica, en un matí o una tarda. Per a centres que ja treballen Dr. Grandel i per als que encara no l'han provat.",
-  "home.tour.54": "<span>Gratuït</span><span>9 tallers</span><span>Edició de matí i de tarda</span>",
-  "home.tour.55": "9 tallers a 8 ciutats",
+  "home.tour.54": "<span>Gratuït</span><span>10 tallers</span><span>Edició de matí i de tarda</span>",
+  "home.tour.55": "10 tallers a 9 ciutats",
   "home.tour.60": "<b>7<small>des</small></b><span>Barcelona</span>",
   "home.tour.61": "<b>9<small>des</small></b><span>Lleida</span>",
   "home.tour.62": "<b>28<small>des</small></b><span>Vic</span>",
   "home.tour.63": "<b>14<small>des</small></b><span>València</span>",
-  "home.tour.64": "<b>15<small>des</small></b><span>Elx</span>",
   "home.tour.65": "Reserva la teva plaça",
   "home.marca.67": "Una marca sòlida al darrere",
   "home.marca.68": "Ciència alemanya des d'<em>Augsburg</em>, des de 1947",
@@ -123,7 +122,9 @@ window.DRG_I18N = {
   "@alt:home.marca.125": "Segellat a la flama d'ampolles de vidre a la línia de producció",
   "@alt:home.marca.126": "Ampolles acabades d'omplir a la línia de producció",
   "@alt:home.marca.127": "Passadís de la seu de Dr. Grandel a Augsburg",
-  "@alt:home.marca.128": "Vestíbul de la seu de Grandel a Augsburg"
+  "@alt:home.marca.128": "Vestíbul de la seu de Grandel a Augsburg",
+  "home.tour.129": "<b>9<small>gen</small></b><span>Múrcia</span>",
+  "home.tour.130": "<b>11<small>gen</small></b><span>Alacant</span>"
  },
  "eu": {
   "@aria:home.top.1": "Dr. Grandel Espainia",
@@ -167,11 +168,11 @@ window.DRG_I18N = {
   "home.testimonios.45": "Pilak guztiz kargatuta ateratzen naiz eta oso pozik nago produktuarekin: emaitzak oso-oso onak dira.",
   "home.testimonios.47": "Azal ederra utzi dit, dena gorantz tiratzen zuen sentsazio ikusgarri horrekin.",
   "@alt:home.tour.49": "Estetizista talde bat diplomarekin, Dr. Grandel Masterclass baten ondoren",
-  "home.tour.51": "Tour Timeless PRO · Azaroa – abendua",
+  "home.tour.51": "Tour Timeless PRO · Azaroa – urtarrila",
   "home.tour.52": "Etorri Timeless probatzera <em>doako tailer batean</em>",
   "home.tour.53": "Estetizistentzako prestakuntza aurreratua: Timeless kabina-protokoloa, horren atzean dagoen zientzia eta praktika, goiz edo arratsalde batean. Dagoeneko Dr. Grandel-ekin lan egiten duten zentroentzat eta oraindik probatu ez dutenentzat.",
-  "home.tour.54": "<span>Doan</span><span>9 tailer</span><span>Goizeko eta arratsaldeko edizioa</span>",
-  "home.tour.55": "9 tailer 8 hiritan",
+  "home.tour.54": "<span>Doan</span><span>10 tailer</span><span>Goizeko eta arratsaldeko edizioa</span>",
+  "home.tour.55": "10 tailer 9 hiritan",
   "home.tour.56": "<b>25<small>aza</small></b><span>Badalona</span>",
   "home.tour.57": "<b>26<small>aza</small></b><span>Bartzelona</span>",
   "home.tour.58": "<b>28<small>aza</small></b><span>Tarragona</span>",
@@ -180,7 +181,6 @@ window.DRG_I18N = {
   "home.tour.61": "<b>9<small>abe</small></b><span>Lleida</span>",
   "home.tour.62": "<b>28<small>abe</small></b><span>Vic</span>",
   "home.tour.63": "<b>14<small>abe</small></b><span>Valentzia</span>",
-  "home.tour.64": "<b>15<small>abe</small></b><span>Elx</span>",
   "home.tour.65": "Erreserbatu zure plaza",
   "home.marca.67": "Marka sendo bat atzean",
   "home.marca.68": "Zientzia alemana <em>Augsburgetik</em>, 1947tik",
@@ -231,7 +231,9 @@ window.DRG_I18N = {
   "@alt:home.marca.125": "Beirazko anpulak garraz zigilatzen ekoizpen-lerroan",
   "@alt:home.marca.126": "Berriki betetako anpulak ekoizpen-lerroan",
   "@alt:home.marca.127": "Dr. Grandelen Augsburgoko egoitzako korridorea",
-  "@alt:home.marca.128": "Grandelen Augsburgoko egoitzako atondoa"
+  "@alt:home.marca.128": "Grandelen Augsburgoko egoitzako atondoa",
+  "home.tour.129": "<b>9<small>urt</small></b><span>Murtzia</span>",
+  "home.tour.130": "<b>11<small>urt</small></b><span>Alacant</span>"
  }
 };
 
