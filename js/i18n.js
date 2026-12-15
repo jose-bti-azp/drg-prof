@@ -67,8 +67,8 @@ window.DRG_I18N = {
   "home.tour.51": "Tour Timeless PRO · Novembre – gener",
   "home.tour.52": "Vine a provar Timeless <em>en un taller gratuït</em>",
   "home.tour.53": "Formació avançada per a esteticistes: el protocol de cabina Timeless, la ciència que hi ha al darrere i la pràctica, en un matí o una tarda. Per a centres que ja treballen Dr. Grandel i per als que encara no l'han provat.",
-  "home.tour.54": "<span>Gratuït</span><span>10 tallers</span><span>Edició de matí i de tarda</span>",
-  "home.tour.55": "10 tallers a 9 ciutats",
+  "home.tour.54": "<span>Gratuït</span><span>11 tallers</span><span>Edició de matí i de tarda</span>",
+  "home.tour.55": "11 tallers a 10 ciutats",
   "home.tour.60": "<b>7<small>des</small></b><span>Barcelona</span>",
   "home.tour.61": "<b>9<small>des</small></b><span>Lleida</span>",
   "home.tour.62": "<b>28<small>des</small></b><span>Vic</span>",
@@ -124,7 +124,8 @@ window.DRG_I18N = {
   "@alt:home.marca.127": "Passadís de la seu de Dr. Grandel a Augsburg",
   "@alt:home.marca.128": "Vestíbul de la seu de Grandel a Augsburg",
   "home.tour.129": "<b>9<small>gen</small></b><span>Múrcia</span>",
-  "home.tour.130": "<b>11<small>gen</small></b><span>Alacant</span>"
+  "home.tour.130": "<b>11<small>gen</small></b><span>Alacant</span>",
+  "home.tour.131": "<b>18<small>gen</small></b><span>Manresa</span>"
  },
  "eu": {
   "@aria:home.top.1": "Dr. Grandel Espainia",
@@ -171,8 +172,8 @@ window.DRG_I18N = {
   "home.tour.51": "Tour Timeless PRO · Azaroa – urtarrila",
   "home.tour.52": "Etorri Timeless probatzera <em>doako tailer batean</em>",
   "home.tour.53": "Estetizistentzako prestakuntza aurreratua: Timeless kabina-protokoloa, horren atzean dagoen zientzia eta praktika, goiz edo arratsalde batean. Dagoeneko Dr. Grandel-ekin lan egiten duten zentroentzat eta oraindik probatu ez dutenentzat.",
-  "home.tour.54": "<span>Doan</span><span>10 tailer</span><span>Goizeko eta arratsaldeko edizioa</span>",
-  "home.tour.55": "10 tailer 9 hiritan",
+  "home.tour.54": "<span>Doan</span><span>11 tailer</span><span>Goizeko eta arratsaldeko edizioa</span>",
+  "home.tour.55": "11 tailer 10 hiritan",
   "home.tour.56": "<b>25<small>aza</small></b><span>Badalona</span>",
   "home.tour.57": "<b>26<small>aza</small></b><span>Bartzelona</span>",
   "home.tour.58": "<b>28<small>aza</small></b><span>Tarragona</span>",
@@ -233,7 +234,8 @@ window.DRG_I18N = {
   "@alt:home.marca.127": "Dr. Grandelen Augsburgoko egoitzako korridorea",
   "@alt:home.marca.128": "Grandelen Augsburgoko egoitzako atondoa",
   "home.tour.129": "<b>9<small>urt</small></b><span>Murtzia</span>",
-  "home.tour.130": "<b>11<small>urt</small></b><span>Alacant</span>"
+  "home.tour.130": "<b>11<small>urt</small></b><span>Alacant</span>",
+  "home.tour.131": "<b>18<small>urt</small></b><span>Manresa</span>"
  }
 };
 
