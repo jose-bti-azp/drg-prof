@@ -264,9 +264,9 @@ header.scrolled{background:rgba(246,241,232,.94);backdrop-filter:blur(10px);box-
 .tour{background:var(--green);color:#f3eee5}
 .tour .eyebrow{color:var(--gold-2)}
 .tour h2 em{color:var(--gold-2)}
-.tour-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(40px,6vw,80px);align-items:center}
-.tour .pic{margin:0;position:relative}
-.tour .pic img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;object-position:50% 45%;border-radius:6px}
+.tour-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:clamp(40px,6vw,80px);align-items:start}
+.tour .pic{margin:0;position:sticky;top:110px}
+.tour .pic img{width:100%;height:auto;aspect-ratio:1100/763;object-fit:cover;object-position:50% 45%;border-radius:6px}
 .tour .pic .badge{position:absolute;top:18px;left:18px;background:var(--gold-soft);color:var(--green-ink);font-weight:600;font-size:15px;letter-spacing:.14em;text-transform:uppercase;padding:9px 16px;border-radius:999px}
 .tour h2{margin:16px 0 20px}
 .tour .lead{color:#ece5d8}
@@ -282,7 +282,7 @@ header.scrolled{background:rgba(246,241,232,.94);backdrop-filter:blur(10px);box-
 .dates li.past span::after{content:var(--past," · ya celebrado");font-size:14px}
 .tour .btn-gold{background:var(--gold-soft);color:var(--green-ink)}
 .tour .btn-gold:hover{background:#fff}
-@media (max-width:900px){.tour-grid{grid-template-columns:1fr}}
+@media (max-width:900px){.tour-grid{grid-template-columns:1fr}.tour .pic{position:relative;top:auto}}
 @media (max-width:560px){.dates{grid-template-columns:repeat(2,1fr)}.dates::after{content:"";background:var(--green)}}
 
 /* marca */
